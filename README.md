@@ -1,16 +1,125 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Marirajan;Final+Year+Computer+Science+Student;Full+Stack+Web+Developer;MERN+Stack+Enthusiast;Building+Modern+Web+Applications;Aspiring+Software+Engineer" />
+</p>
+# 👋 Hi, I'm Marirajan
 
-<!--
-**smarirajan302007-code/smarirajan302007-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year Computer Science Student  
+💻 Full Stack Web Developer | MERN Stack Enthusiast  
+🚀 Passionate about building scalable web applications and solving real-world problems through technology.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🎓 Final Year B.Sc. Computer Science Student
+- 🌱 Currently learning **MERN Stack**, **Python**, and **System Design**
+- 💻 Interested in Full Stack Development and Database Management
+- 🔥 Love building modern, responsive, and user-friendly web applications
+- 📚 Always exploring new technologies and improving my coding skills
+- 🎯 Goal: Become a Software Engineer at a leading tech company
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- React.js
+- Tailwind CSS
+- Bootstrap
+
+### Backend
+- Node.js
+- Express.js
+- Python
+- Django (Learning)
+
+### Database
+- MongoDB
+- MySQL
+- PostgreSQL
+- Oracle SQL
+
+### Tools & Technologies
+- Git
+- GitHub
+- VS Code
+- Postman
+- npm
+- Vercel
+- Netlify
+
+---
+
+## 📌 Current Focus
+
+- 🌐 Building Full Stack MERN Projects
+- 🤖 Integrating AI into Web Applications
+- 🔒 Learning Authentication & Security
+- 📊 Database Design and Optimization
+- ☁️ Deployment & Cloud Hosting
+
+---
+
+## 📂 Featured Projects
+
+### 🌐 Developer Portfolio
+A modern personal portfolio website showcasing my projects, skills, certifications, and achievements.
+
+### 🗳️ Digital Voting System with AI Chatbot
+Secure online voting platform with AI-powered assistance, voter verification, and admin dashboard.
+
+### 📄 Resume Builder
+Create professional resumes with live preview, multiple templates, PDF export, and secure user authentication.
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 🌟 Goals for 2026
+
+- ✅ Master MERN Stack
+- ✅ Build 15+ Real-world Projects
+- ✅ Contribute to Open Source
+- ✅ Strengthen DSA & Problem Solving
+- ✅ Secure a Software Developer Role
+
+---
+
+## 🤝 Connect with Me
+
+📧 Email: s.marirajan@example.com
+
+🌐 Portfolio: https://portfolio-in-marirajan.vercel.app/
+
+💼 LinkedIn: https://www.linkedin.com/in/s-marirajan302007/
+
+🐙 GitHub: https://github.com/smarirajan302007-code
+
+---
+
+<div align="center">
+
+### ⭐ "Code. Learn. Build. Improve. Repeat."
+
+![](https://komarev.com/ghpvc/?username=smarirajan302007-code&color=blue)
+
+</div>
