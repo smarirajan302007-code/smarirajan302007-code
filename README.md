@@ -106,7 +106,7 @@ Create professional resumes with live preview, multiple templates, PDF export, a
 
 ## 🤝 Connect with Me
 
-📧 Email: s.marirajan302007@example.com
+📧 Email: s.marirajan302007@gmail.com
 
 🌐 Portfolio: https://portfolio-in-marirajan.vercel.app/
 
