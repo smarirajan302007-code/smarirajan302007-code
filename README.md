@@ -80,9 +80,9 @@ Create professional resumes with live preview, multiple templates, PDF export, a
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=smarirajan302007-code&show_icons=true&theme=tokyonight"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=smarirajan302007-code&theme=tokyonight"/>
 
 </p>
 
@@ -106,7 +106,7 @@ Create professional resumes with live preview, multiple templates, PDF export, a
 
 ## 🤝 Connect with Me
 
-📧 Email: s.marirajan@example.com
+📧 Email: s.marirajan302007@example.com
 
 🌐 Portfolio: https://portfolio-in-marirajan.vercel.app/
 
